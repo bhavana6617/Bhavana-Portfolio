@@ -6,10 +6,7 @@ export const Skills = () => {
       name: "Cisco Networking",
       image: "https://cdn.simpleicons.org/cisco/FFFFFF",
     },
-    {
-      name: "AWS",
-      image: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg",
-    },
+    
     {
       name: "Google Cloud Run",
       image: "https://cdn.simpleicons.org/googlecloud/FFFFFF",
@@ -30,10 +27,7 @@ export const Skills = () => {
       name: "Grafana",
       image: "https://cdn.simpleicons.org/grafana/FFFFFF",
     },
-    {
-      name: "ServiceNow",
-      image: "https://cdn.simpleicons.org/servicenow/FFFFFF",
-    },
+   
     {
       name: "Python",
       image: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
