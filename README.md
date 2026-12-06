@@ -2,50 +2,66 @@
 
 🌐 **Live Portfolio:** [View My Portfolio](https://bhavana-portfolio-swart.vercel.app/)
 
-Welcome to my personal portfolio! I'm Bhavana Rasamsetti, an AI-focused full-stack engineer and M.Sc. Web Engineering student at TU Chemnitz, Germany.
+Welcome to my personal portfolio! I'm Bhavana Rasamsetti, a network and cloud infrastructure professional and M.Sc. Web Engineering student at TU Chemnitz, Germany. I'm open to new opportunities in Germany.
 
-This portfolio showcases my technical skills, professional experience, and projects in web development, Generative AI, LLM applications, Retrieval-Augmented Generation (RAG), data analytics, and workflow automation.
+This portfolio showcases my skills, professional experience, and projects in enterprise networking, cloud and DevOps, and AI-powered workflow automation.
 
 ## 🚀 Tech Stack
 
-- **Frontend:** React, JavaScript, React-Bootstrap, CSS
-- **AI & Generative AI:** LLMs, RAG, OpenAI API, LangChain
-- **Backend:** Node.js, Express.js, Python, FastAPI
-- **Databases & Data:** SQL, MongoDB, Pinecone, Power BI
-- **Tools & Deployment:** Git, GitHub, Docker, Vercel, Google Cloud Run
+- **Networking & Infrastructure:** Cisco Switching, VLAN, STP, Port Security, TCP/IP, Subnetting
+- **Cloud & DevOps:** AWS, Google Cloud Run, Docker, GitLab CI/CD, GitHub Actions, Git
+- **Programming & Data:** Python, SQL, JavaScript
+- **AI & Automation:** OpenAI API, RAG, Pinecone, n8n, FastAPI
+- **Monitoring & ITSM:** Grafana, ServiceNow, Jira, Confluence, Agile
 
 ## 🌟 Featured Projects
 
 ### LexAI — AI-Powered Legal Contract Risk Analyzer
 
-An AI-powered application that analyzes legal contracts, identifies potential risks, and answers contract-specific questions using evidence-backed responses.
+A RAG-based application that analyzes legal contracts, identifies potential risks, and answers contract-specific questions using evidence-backed responses. Evaluated with RAGAS and deployed on Google Cloud Run.
 
-- **Technologies:** Python, FastAPI, RAG, OpenAI API, Pinecone
-- **Live Demo:** [Try LexAI](https://legal-contract-risk-analyzer-blue.vercel.app)
+- **Technologies:** Python, FastAPI, RAG, OpenAI API, Pinecone, RAGAS, Google Cloud Run
 - **GitHub:** [View Source Code](https://github.com/bhavanarasamsetti/legal-contract-risk-analyzer)
 
 ### PayFlow Support Intelligence
 
-An AI-powered customer support automation platform that classifies tickets, detects sentiment and priority, and automates workflows.
+A customer support automation platform that automates ticket triage by classifying tickets, detecting sentiment and priority, and routing workflows. Deployed with GitHub Actions CI/CD on Google Cloud Run and Vercel.
 
-- **Technologies:** React, TypeScript, Node.js, Express.js, OpenAI API, n8n
-- **Live Demo:** [Try PayFlow](https://payflow-support-intelligence.vercel.app)
+- **Technologies:** n8n, OpenAI API, GitHub Actions, Google Cloud Run, Vercel
 - **GitHub:** [View Source Code](https://github.com/bhavanarasamsetti/payflow-support-intelligence)
 
 ### Other Projects
 
-Explore my GitHub repositories for additional projects in financial analytics, customer analytics, web development, and interactive applications.
+Explore my GitHub repositories for additional projects and experiments.
 
 ## 💼 Professional Experience
 
-**Infosys — System Associate**
+**Infosys — Network Administrator** (05/2022 – 05/2024, India)
 
-Worked for over two years on enterprise data analytics, reporting, SQL, and data-driven business processes.
+Administered enterprise Cisco Layer 2 networks, including VLANs, STP, and port security. Resolved IT incidents in ServiceNow with 95% SLA compliance, monitored network performance with Grafana, and supported Docker-based deployments through GitLab CI/CD pipelines.
+
+**Rooman Technologies — Networking Intern** (10/2021 – 02/2022, India)
+
+Configured VLANs and switch ports and troubleshot Layer 2 connectivity issues in hands-on networking exercises.
 
 ## 🎓 Education
 
 **M.Sc. Web Engineering**  
-TU Chemnitz, Germany
+TU Chemnitz, Germany (10/2024 – Present)
+
+**B.Sc. Computer Science**  
+Krishna University, India (06/2017 – 09/2020)
+
+## 📜 Certifications
+
+- CCNA Training — Rooman Technologies
+- Agile with Atlassian Jira — Coursera
+- AI Fluency: Framework & Foundations — Anthropic
+
+## 🌍 Languages
+
+- English (C1)
+- German (B1)
 
 ## 💻 Run Locally
 

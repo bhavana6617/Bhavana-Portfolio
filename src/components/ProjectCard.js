@@ -39,11 +39,7 @@ export const ProjectCard = ({
               </a>
             )}
 
-            {demoUrl && (
-              <a href={demoUrl} target="_blank" rel="noreferrer">
-                Live Demo ↗
-              </a>
-            )}
+          
           </div>
         </div>
       </article>

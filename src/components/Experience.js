@@ -4,19 +4,18 @@ import "./Experience.css";
 
 const experiences = [
   {
-    id: 1,
-    company: "Infosys",
-    role: "System Associate",
+    role: "Network Administrator",
     period: "May 2022 – May 2024",
     location: "Bangalore, India",
     logo: "/images/infosys-logo.png",
-    skills: ["Python", "Oracle SQL", "Power BI", "Excel", "Data Analytics"],
+    skills: ["Cisco Switching", "VLAN", "ServiceNow", "Grafana", "GitLab CI/CD", "Docker"],
      points: [
-      "Automated data processing and reporting workflows using Python and SQL to improve reporting efficiency.",
-      "Developed Power BI dashboards and Excel reports, reducing manual reporting time by 50%.",
-      "Analyzed large datasets using Python and Oracle SQL to support process monitoring and improve process adherence by 17%.",
-      "Supported A/B testing and statistical analysis to evaluate user behavior and contribute to an 8% increase in user engagement.",
-      "Contributed to fraud-risk analysis and model validation, supporting a 15% improvement in prediction accuracy.",
+      "Administered Cisco Layer 2 switches in an enterprise network, configuring VLANs, access and trunk ports, STP and port security for segmentation, stability and security.",
+      "Diagnosed switch port failures, link issues and connectivity faults across the LAN, restoring services with minimal disruption.",
+      "Managed IP addressing, subnetting and MACD activities (moves, adds, changes, disposals) while keeping services running during network changes.",
+      "Resolved IT incidents in ServiceNow as part of a 4-member team, maintaining 95% SLA compliance.",
+      "Monitored network performance with Grafana dashboards, catching infrastructure issues early and cutting troubleshooting time by 15%.",
+      "Supported Docker-based deployments by maintaining GitLab CI/CD pipelines and troubleshooting build failures.",
     ],
   },
   {
@@ -26,26 +25,25 @@ const experiences = [
     period: "October 2021 – February 2022",
     location: "Bangalore, India",
     logo: "/images/rooman-logo.png",
-    skills: [
+        skills: [
       "Networking",
       "CCNA Fundamentals",
+      "VLAN",
       "Switches",
-      "Network Protocols",
+      "Troubleshooting",
     ],
     points: [
       <>
-        Gained practical exposure to networking concepts, protocols, and
-        network infrastructure.
+        Configured VLANs and switch ports, including access and trunk
+        ports, in hands-on networking exercises.
       </>,
       <>
-        Learned about network switches, configuration, and connectivity.
+        Verified connectivity and IP settings using ping and ipconfig to
+        test communication between devices.
       </>,
       <>
-        Participated in technical presentations and practical networking
-        activities.
-      </>,
-      <>
-        Developed foundational knowledge of network troubleshooting.
+        Troubleshot switch connectivity and configuration issues,
+        building practical skills in Layer 2 networking.
       </>,
     ],
   },
@@ -59,7 +57,7 @@ export const Experience = () => {
           <p className="section-subtitle">MY PROFESSIONAL JOURNEY</p>
           <h2>Work Experience</h2>
           <p className="experience-intro">
-            My professional experience across software, data, and networking.
+            My professional experience across networking, cloud infrastructure, and IT operations.
           </p>
         </div>
 

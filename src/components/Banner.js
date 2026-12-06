@@ -25,23 +25,24 @@ export const Banner = () => {
                     <span>Bhavana Rasamsetti.</span>
                   </h1>
 
-                 <h2 className="hero-subtitle">
-  AI-Focused Full-Stack Engineer
-  <span> | LLM Applications | Python &amp; SQL</span>
+                                            <h2 className="hero-subtitle">
+  Network &amp; Cloud Infrastructure
+  <span> | AWS | DevOps | AI Automation</span>
 </h2>
 
                   <p className="hero-description">
-  I build web applications and AI-powered solutions using modern
-  software technologies, LLMs, and workflow automation. With 2+
-  years of experience in enterprise data analytics at Infosys,
-  I'm currently pursuing an M.Sc. in Web Engineering at TU Chemnitz.
+  I keep systems running and make them smarter. For 2+ years at
+  Infosys, I administered enterprise Cisco networks, handled
+  incidents, and supported CI/CD pipelines. Now I'm building
+  cloud-deployed, AI-powered automation, while completing my M.Sc.
+  in Web Engineering at TU Chemnitz. I'm open to new opportunities
+  in Germany.
 </p>
-
                  <div className="hero-specialties">
-  <span>Full-Stack Development</span>
-  <span>Generative AI &amp; LLMs</span>
+  <span>Cisco Networking</span>
+  <span>Cloud &amp; DevOps</span>
   <span>RAG &amp; AI Applications</span>
-  <span>Data Analytics &amp; Automation</span>
+  <span>Workflow Automation</span>
 </div>
 
                  
